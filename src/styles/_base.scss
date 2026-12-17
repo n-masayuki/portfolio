@@ -209,8 +209,8 @@ body {
   min-width: 320px;
   color: var(--color-text);
   background: var(--color-background);
-  font-family: var(--font-line-seed-jp);
-  // font-family: var(--font-sans-jp);
+  // font-family: var(--font-line-seed-jp);
+  font-family: var(--font-sans-jp);
   // font-family: var(--font-noto-sans-jp);
   // letter-spacing: 0.1em;
   line-height: 1.8;
@@ -227,21 +227,21 @@ body {
 // }
 
 // Self-hosted - Google Fonts
-@font-face {
-  font-family: 'LINESeedJP';
-  src: url('/fonts/LINESeedJP-Regular.woff2') format('woff2');
-  font-display: swap;
-  font-weight: 400;
-  font-style: normal;
-}
+// @font-face {
+//   font-family: 'LINESeedJP';
+//   src: url('/fonts/LINESeedJP-Regular.woff2') format('woff2');
+//   font-display: swap;
+//   font-weight: 400;
+//   font-style: normal;
+// }
 
-@font-face {
-  font-family: 'LINESeedJP';
-  src: url('/fonts/LINESeedJP-Bold.woff2') format('woff2');
-  font-display: swap;
-  font-weight: 700;
-  font-style: normal;
-}
+// @font-face {
+//   font-family: 'LINESeedJP';
+//   src: url('/fonts/LINESeedJP-Bold.woff2') format('woff2');
+//   font-display: swap;
+//   font-weight: 700;
+//   font-style: normal;
+// }
 
 @font-face {
   font-family: 'Grape Nuts';
